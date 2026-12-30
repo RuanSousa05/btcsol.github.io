@@ -48,6 +48,22 @@
   .sobe { color: #2ee59d; }
   .desce { color: #ff5d73; }
   .velho { opacity: .35; }
+  /* Tela deitada: BTC à esquerda, total no meio, SOL à direita */
+  @media (orientation: landscape) {
+    body { flex-direction: row; align-items: stretch; }
+    section { flex: 1 1 0; min-width: 0; padding: 2vh 1.5vw; }
+    #total { flex: 0 0 26%; min-width: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2vh 1vw; border: 0; border-left: 1px solid rgba(255,255,255,.1); border-right: 1px solid rgba(255,255,255,.1); }
+    .rotulo { font-size: min(2.4vw, 5.5vh); }
+    .preco { font-size: min(7.5vw, 19vh); margin-top: 2vh; }
+    .legenda { margin-top: 3vh; font-size: min(1.4vw, 3.4vh); }
+    .lucro { font-size: min(5vw, 13vh); }
+    .valor { font-size: min(2.4vw, 6vh); }
+    .valor span:first-child { display: block; font-size: .75em; margin-top: 1vh; }
+    .detalhes { margin-top: 2vh; font-size: min(1.7vw, 4vh); }
+    .fonte { font-size: min(1.5vw, 3.4vh); margin-top: 2vh; }
+    .total-valor { font-size: min(3.5vw, 10vh); margin: 2vh 0; }
+    .total-lucro { font-size: min(2.3vw, 6vh); }
+  }
 </style>
 </head>
 <body>
